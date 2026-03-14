@@ -38,6 +38,17 @@ void ApplTimerExpired1(SoftTimer_t *timer);
 
 static uint8_t LED_State = 0U;
 
+/* 灯光状态: 0=全暗 1=流水执行中 2=常亮 */
+#define LIGHT_STATE_OFF    0U
+#define LIGHT_STATE_FLOW   1U
+#define LIGHT_STATE_ON     2U
+static uint8_t lightState = LIGHT_STATE_OFF;
+#define IDLE_TIMEOUT_CNT   (60000U / 20U)  /* 1分钟, ApplTimer1间隔20ms */
+#define KEY_COOLDOWN_CNT   (500U / 20U)    /* 熄灭后500ms内忽略按键,防止误触启动流水 */
+static uint16_t idleCount = 0U;
+static uint16_t keyCooldown = 0U;
+static uint8_t flowIndex = 0U;
+
 uint8_t APPL_GetLEDState(void)
 {
     return LED_State;
@@ -186,68 +197,79 @@ void ApplTimerExpired(SoftTimer_t *timer)
     temp.value[0] = ROOM_TEMPERATURE;
     temp.value[1] = ROOM_TEMPERATURE;
     temp.value[2] = ROOM_TEMPERATURE;
-    static uint8_t index = 0U;
-    (void)CLM_SetRGBL((LedNum_t)index++,temp, 255U, 255U, 255U,1023U, 500U);
+    (void)CLM_SetRGBL((LedNum_t)flowIndex++,temp, 255U, 255U, 255U,1023U, 500U);
 
-    if(index >= 8)
+    if(flowIndex >= LED_NUM)
     {
-    //   for(int i = 0; i < 8; i++)
-    //   {
-    //     (void)CLM_SetRGBL((LedNum_t)i,temp, 0U, 0U, 0U,0U, 500U);
-    //   }
-      index = 8;
+      flowIndex = LED_NUM;
+      SoftTimer_Stop(&ApplTimer);
+      lightState = LIGHT_STATE_ON;
+      idleCount = 0U;
+      LED_State = 1U;
     }
-
 } 
 
 
 
-void ApplTimerExpired1(SoftTimer_t *timer)
+static void turnOffAllLeds(void)
 {
   ColorTemperature_t temp;
   temp.value[0] = ROOM_TEMPERATURE;
   temp.value[1] = ROOM_TEMPERATURE;
   temp.value[2] = ROOM_TEMPERATURE;
-
-  static bool press_Flag ;
-  static bool press_Flag_pre ;
-  static bool release_Flag_pre ;
-  if(Key_Read(10) != 0) // pressed
+  for (uint8_t i = 0U; i < LED_NUM; i++)
   {
-      for(int i = 0; i < 8; i++)
-        (void)CLM_SetRGBL((LedNum_t)i,temp, 255U, 255U, 255U,1023U, 500U);
+    (void)CLM_SetRGBL((LedNum_t)i, temp, 0U, 0U, 0U, 0U, 500U);
   }
-    
-    // if(press_Flag == 1)
-    // {
-    //   if(press_Flag_pre == 0)
-    //     press_Flag_pre = 1;
-    //   // reopen lighting
-    //   if(press_Flag_pre == 1)
-    //   {
-    //     for(int i = 0; i < 8; i++)
-    //     {
-    //       (void)CLM_SetRGBL((LedNum_t)i,temp, 0U, 0U, 0U,0U, 500U);
-    //     }
-    //     SoftTimer_Start(&ApplTimer);  //running
-    //     release_Flag_pre = 0;
-    //   }
-    // }
-    // else
-    // {
-    //   if(release_Flag_pre == 0)
-    //     release_Flag_pre = 1;
-    //   // turn off
-    //   if(release_Flag_pre == 1)
-    //   {
-    //     for(int i = 0; i < 8; i++)
-    //     {
-    //       (void)CLM_SetRGBL((LedNum_t)i,temp, 0U, 0U, 0U,0U, 500U);
-    //     }
-    //     SoftTimer_Stop(&ApplTimer);  //shutdown
-    //     press_Flag_pre = 0;
-    //   }
-    // }
+  LED_State = 0U;
+}
+
+void ApplTimerExpired1(SoftTimer_t *timer)
+{
+  uint32_t keyVal = Key_Read(10U);
+
+  if (lightState == LIGHT_STATE_FLOW)
+  {
+    /* 流水中忽略按键 */
+    return;
+  }
+
+  if (lightState == LIGHT_STATE_ON)
+  {
+    if (keyVal != 0U)
+    {
+      /* 常亮时按键: 直接熄灭 */
+      turnOffAllLeds();
+      lightState = LIGHT_STATE_OFF;
+      flowIndex = 0U;
+      keyCooldown = KEY_COOLDOWN_CNT;  /* 冷却期内忽略按键,防止误触启动流水 */
+    }
+    else
+    {
+      /* 1分钟无操作则熄灭 */
+      idleCount++;
+      if (idleCount >= IDLE_TIMEOUT_CNT)
+      {
+        turnOffAllLeds();
+        lightState = LIGHT_STATE_OFF;
+        flowIndex = 0U;
+        idleCount = 0U;
+      }
+    }
+    return;
+  }
+
+  /* LIGHT_STATE_OFF: 全暗时按键启动流水 (冷却期内忽略,防止熄灭后误触) */
+  if (keyCooldown > 0U)
+  {
+    keyCooldown--;
+  }
+  else if (keyVal != 0U)
+  {
+    flowIndex = 0U;
+    lightState = LIGHT_STATE_FLOW;
+    SoftTimer_Start(&ApplTimer);
+  }
 }
 
 void APPL_TaskHandler(void)
@@ -259,7 +281,9 @@ void APPL_TaskHandler(void)
     temp.value[2] = ROOM_TEMPERATURE;
     switch(applState){
     case TASK_STATE_INIT:
-      // SoftTimer_Start(&ApplTimer);
+      flowIndex = 0U;
+      lightState = LIGHT_STATE_FLOW;
+      SoftTimer_Start(&ApplTimer);
       SoftTimer_Start(&ApplTimer1);
       applState = TASK_STATE_ACTIVE;
       break;

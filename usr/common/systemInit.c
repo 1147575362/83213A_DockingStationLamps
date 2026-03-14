@@ -41,6 +41,17 @@ void leds_driver_Init(void)
     PWM_Init(PWM_PRESCALER_DIVIDE_1, PWM_VALUE_MAX);
 }
 
+void LINS_GPIOInit(void)
+{  
+    IOCTRLA_SFRS->LIN.LINS_HWMODE = 0U;
+    IOCTRLA_SFRS->LIN.LINS_TXENA = 1U;
+}
+// void LINM_GPIOInit(void)
+// {
+//     IOCTRLA_SFRS->LIN.LINM_HWMODE = 0U;
+//     IOCTRLA_SFRS->LIN.LINM_TXENA = 1U;
+// }
+
 
 void gpios_init(void)
 {
@@ -89,6 +100,10 @@ void SYS_Init(void)
 #endif
     /* Init gpios settings */
     gpios_init();
+
+    LINS_GPIOInit();
+    // LINM_GPIOInit();
+
     /* Init LED current and PWM settings */
     leds_driver_Init();
     

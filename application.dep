@@ -37,7 +37,7 @@
             <file>$PROJ_DIR$\drivers\hal\inc\lin_device.h</file>
             <file>$PROJ_DIR$\drivers\hal\inc\spi_device.h</file>
             <file>$PROJ_DIR$\drivers\core\inc\verne.h</file>
-            <file>$PROJ_DIR$\usr\library\colorMixingTask.h</file>
+            <file>$PROJ_DIR$\usr\library\ColorMixingTask.h</file>
             <file>$PROJ_DIR$\usr\common\appConfig.h</file>
             <file>$PROJ_DIR$\usr\library\softTimerTask.h</file>
             <file>$PROJ_DIR$\Function_Blocks\ColorMixingTask\colorFormula.h</file>
@@ -671,7 +671,7 @@
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 108 131 235 133 116 33 132 71 122 98 148 14 136 124 232 70 174 183 117 194 238 44 32 36 45 16 118 95 31 141 159 139 110 123 121 111 241 37 35 34 40 29 19 20 25 201 185 114 74 158 140 138 143 128 119 113 120 115 126 198 86 253 181 18 42 1 5</file>
+                    <file> 34 119 235 33 108 111 25 140 126 148 29 74 143 120 238 14 44 40 19 20 117 201 185 114 158 138 128 113 115 198 86 194 118 241 132 37 45 35 32 36 133 16 71 95 31 141 136 159 131 139 124 110 122 123 232 121 116 70 174 183 98 18 42 253 181 1 5</file>
                 </tool>
             </inputs>
         </file>
@@ -1284,7 +1284,7 @@
                 </tool>
                 <tool>
                     <name>BICOMP</name>
-                    <file> 111 71 235 122 238 36 42 108 131 116 26 5 136 124 232 70 1 33 138 132 144 39 32 20 16 118 194 95 31 141 159 139 110 123 121 86 183 98 117 40 201 45 0 148 34 6 19 25 185 114 74 158 140 143 128 119 113 120 115 126 198 174 253 181 35 44 18 241 29 14 133 47</file>
+                    <file> 238 117 194 32 31 86 110 235 36 42 16 118 159 121 183 40 26 132 20 95 141 139 123 98 33 138 144 39 5 111 108 71 136 131 124 122 232 116 70 1 201 45 0 148 34 6 19 25 185 114 74 158 140 143 128 119 113 120 115 126 198 174 253 181 35 44 18 241 29 14 133 47</file>
                 </tool>
             </inputs>
         </file>
