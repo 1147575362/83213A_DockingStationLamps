@@ -1,0 +1,906 @@
+###############################################################################
+#
+# IAR ELF Linker V8.30.1.114/W32 for ARM                  14/Mar/2026  21:00:57
+# Copyright 2007-2018 IAR Systems AB.
+#
+#    Output file  =  
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Exe\rugby_hp_cs01_app.out
+#    Map file     =  
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\List\rugby_hp_cs01_app.map
+#    Command line =  
+#        -f C:\Users\11475\AppData\Local\Temp\EW68A6.tmp
+#        (D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\adc_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\adc_device_2_time_division_multiplex.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\applicationTask.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\buck_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\usr\library\BuckOperation.a
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\clock_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\colorCompensationTask.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\usr\library\ColorMixingTask_RugbyHP_CS01.a
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\crc32.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\cstartup_M.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\flash_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\getchar.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\gpio_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\hwcfg.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\hwProtection.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\LedParamTables_OSRAM_LRTB_GVSG.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\lin_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\linMasterTask.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\linslaveTask.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\linslaveTask_J2602.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\linslaveTask_Private.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\linsNodeCfgIdentify.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\linsNodeCfgIdentify_J2602.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\usr\library\LinStackTask_RugbyHP_CS01.a
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\low_level_init.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\main.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\measureTask.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\measureTask_2_time_division_multiplex.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\pdsTask.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\pmu_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\putchar.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\pwm_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\pwm_device_2_time_division_multiplex.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\pwmAux_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\safetyMonitorTask.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\usr\library\SoftTimerTask_RugbyHP_CS01.a
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\spi_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\systemInit.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\systick_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\taskManager.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\timer_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\uart_device.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\validation.o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj\wdt_device.o
+#        --no_out_extension -o
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Exe\rugby_hp_cs01_app.out
+#        --map
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\List\rugby_hp_cs01_app.map
+#        --config
+#        D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\rugbyHP_cs01_app.icf
+#        --entry __iar_program_start --inline --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at 0x0 { ro section .intvec };
+"P1":  place in [from 0x0 to 0xffff] { ro };
+define block CSTACK with size = 2K, alignment = 8 { };
+define block HEAP with size = 2K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'3fff] {
+          rw, block CSTACK, block HEAP };
+initialize by copy { rw };
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                        0xc0
+  .intvec            const            0x0    0xc0  cstartup_M.o [1]
+                                   - 0xc0    0xc0
+
+"P1":                                      0x8697
+  .text              ro code         0xc0  0x1b14  colorFormula.o [3]
+  .text              ro code       0x1bd4    0x1e  U64Shr.o [7]
+  .text              ro code       0x1bf2    0x7e  lz77_init_single.o [7]
+  .text              ro code       0x1c70    0x32  I64Mul.o [7]
+  .text              ro code       0x1ca4    0x20  LedParamTables_OSRAM_LRTB_GVSG.o [1]
+  .text              ro code       0x1cc4    0xe0  I32DivModFast.o [7]
+  .text              ro code       0x1da4   0x2f4  pdsTask.o [1]
+  .text              ro code       0x2098    0x5c  ABImemcpy.o [7]
+  .text              ro code       0x20f4    0xa8  I64DivMod.o [7]
+  .text              ro code       0x219c    0x70  crc32.o [1]
+  .text              ro code       0x220c   0x410  linslaveTask.o [1]
+  .text              ro code       0x261c   0xafc  LinStackTask.o [4]
+  .text              ro code       0x3118   0x54c  linsNodeCfgIdentify.o [1]
+  .text              ro code       0x3664  0x12bc  ColorMixingTask.o [3]
+  .text              ro code       0x4920    0xb8  flash_device.o [1]
+  .text              ro code       0x49d8    0xa4  taskManager.o [1]
+  .text              ro code       0x4a7c   0x8cc  applicationTask.o [1]
+  .text              ro code       0x5348   0x2f6  lin_device.o [1]
+  .text              ro code       0x5640    0xa8  clock_device.o [1]
+  .text              ro code       0x56e8    0x14  uwrite4.o [7]
+  .text              ro code       0x56fc    0xfc  softTimerTask.o [5]
+  .text              ro code       0x57f8   0x270  pwm_device.o [1]
+  .text              ro code       0x5a68    0x5c  wdt_device.o [1]
+  .text              ro code       0x5ac4   0x140  gpio_device.o [1]
+  .text              ro code       0x5c04   0xc40  measureTask.o [1]
+  .text              ro code       0x6844   0x398  hwcfg.o [1]
+  .text              ro code       0x6bdc   0x65c  adc_device.o [1]
+  .text              ro code       0x7238   0x288  colorCompensationTask.o [1]
+  .text              ro code       0x74c0   0x24c  safetyMonitorTask.o [1]
+  .text              ro code       0x770c   0x18c  hwProtection.o [1]
+  .text              ro code       0x7898    0xa8  buck_device.o [1]
+  .text              ro code       0x7940   0x230  buckOperation.o [2]
+  .rodata            const         0x7b70   0x1e8  LedParamTables_OSRAM_LRTB_GVSG.o [1]
+  .rodata            const         0x7d58   0x1e8  LedParamTables_OSRAM_LRTB_GVSG.o [1]
+  .rodata            const         0x7f40   0x1e8  LedParamTables_OSRAM_LRTB_GVSG.o [1]
+  .text              ro code       0x8128   0x110  systemInit.o [1]
+  .text              ro code       0x8238    0xfc  pmu_device.o [1]
+  .text              ro code       0x8334    0x6c  systick_device.o [1]
+  .text              ro code       0x83a0    0x98  uart_device.o [1]
+  .text              ro code       0x8438    0x8c  timer_device.o [1]
+  .text              ro code       0x84c4    0x88  low_level_init.o [1]
+  .text              ro code       0x854c    0x4c  pwmAux_device.o [1]
+  .text              ro code       0x8598    0x3c  zero_init3.o [7]
+  .text              ro code       0x85d4    0x28  data_init.o [7]
+  .iar.init_table    const         0x85fc    0x20  - Linker created -
+  .text              ro code       0x861c    0x1e  cmain.o [7]
+  .text              ro code       0x863a    0x10  main.o [1]
+  .text              ro code       0x864a     0x8  exit.o [6]
+  .text              ro code       0x8654     0xa  cexit.o [7]
+  .text              ro code       0x8660     0xc  XXexit.o [7]
+  .rodata            const         0x866c    0x14  lin_device.o [1]
+  .text              ro code       0x8680    0x10  cstartup_M.o [1]
+  .rodata            const         0x8690     0x8  linslaveTask.o [1]
+  .rodata            const         0x8698     0x8  colorFormula.o [3]
+  .text              ro code       0x86a0     0x2  spi_device.o [1]
+  .rodata            const         0x86a2     0x0  zero_init3.o [7]
+  .rodata            const         0x86a2     0x0  lz77_init_single.o [7]
+  Initializer bytes  const         0x86a2    0xb5  <for P2-1>
+                                 - 0x8757  0x8697
+
+"P2", part 1 of 3:                          0x1bd
+  P2-1                        0x2000'0000   0x1bd  <Init block>
+    .data            inited   0x2000'0000    0x18  applicationTask.o [1]
+    .data            inited   0x2000'0018     0x4  clock_device.o [1]
+    .data            inited   0x2000'001c    0x18  colorCompensationTask.o [1]
+    .data            inited   0x2000'0034    0x24  linslaveTask.o [1]
+    .data            inited   0x2000'0058    0x40  linslaveTask.o [1]
+    .data            inited   0x2000'0098    0x18  measureTask.o [1]
+    .data            inited   0x2000'00b0    0x18  safetyMonitorTask.o [1]
+    .data            inited   0x2000'00c8    0x24  taskManager.o [1]
+    .data            inited   0x2000'00ec    0x20  timer_device.o [1]
+    .data            inited   0x2000'010c    0x11  LinStackTask.o [4]
+    .data            inited   0x2000'0120    0x5c  LinStackTask.o [4]
+    .data            inited   0x2000'017c    0x18  LinStackTask.o [4]
+    .data            inited   0x2000'0194    0x20  LinStackTask.o [4]
+    .data            inited   0x2000'01b4     0x2  taskManager.o [1]
+    .data            inited   0x2000'01b6     0x4  ColorMixingTask.o [3]
+    .data            inited   0x2000'01ba     0x1  colorCompensationTask.o [1]
+    .data            inited   0x2000'01bb     0x1  measureTask.o [1]
+    .data            inited   0x2000'01bc     0x1  measureTask.o [1]
+                            - 0x2000'01bd   0x1bd
+
+"P2", part 2 of 3:                         0x152c
+  .bss               zero     0x2000'01c0   0x5b8  measureTask.o [1]
+  .bss               zero     0x2000'0778   0x4a0  ColorMixingTask.o [3]
+  .bss               zero     0x2000'0c18   0x400  crc32.o [1]
+  .bss               zero     0x2000'1018   0x1f4  pdsTask.o [1]
+  .bss               zero     0x2000'120c   0x180  ColorMixingTask.o [3]
+  .bss               zero     0x2000'138c   0x120  colorFormula.o [3]
+  .bss               zero     0x2000'14ac    0x80  linslaveTask.o [1]
+  .bss               zero     0x2000'152c    0x80  linslaveTask.o [1]
+  .bss               zero     0x2000'15ac    0x30  pwm_device.o [1]
+  .bss               zero     0x2000'15dc    0x24  gpio_device.o [1]
+  .bss               zero     0x2000'1600    0x20  uart_device.o [1]
+  .bss               zero     0x2000'1620    0x10  lin_device.o [1]
+  .bss               zero     0x2000'1630    0x10  LinStackTask.o [4]
+  .bss               zero     0x2000'1640     0x8  adc_device.o [1]
+  .bss               zero     0x2000'1648     0x8  measureTask.o [1]
+  .bss               zero     0x2000'1650     0x8  pwmAux_device.o [1]
+  .bss               zero     0x2000'1658     0x8  safetyMonitorTask.o [1]
+  .bss               zero     0x2000'1660     0x8  softTimerTask.o [5]
+  .bss               zero     0x2000'1668     0x8  colorFormula.o [3]
+  .bss               zero     0x2000'1670     0x4  adc_device.o [1]
+  .bss               zero     0x2000'1674     0x4  applicationTask.o [1]
+  .bss               zero     0x2000'1678     0x4  applicationTask.o [1]
+  .bss               zero     0x2000'167c     0x4  applicationTask.o [1]
+  .bss               zero     0x2000'1680     0x4  applicationTask.o [1]
+  .bss               zero     0x2000'1684     0x4  applicationTask.o [1]
+  .bss               zero     0x2000'1688     0x4  applicationTask.o [1]
+  .bss               zero     0x2000'168c     0x4  buck_device.o [1]
+  .bss               zero     0x2000'1690     0x4  hwProtection.o [1]
+  .bss               zero     0x2000'1694     0x4  hwProtection.o [1]
+  .bss               zero     0x2000'1698     0x4  lin_device.o [1]
+  .bss               zero     0x2000'169c     0x4  lin_device.o [1]
+  .bss               zero     0x2000'16a0     0x4  lin_device.o [1]
+  .bss               zero     0x2000'16a4     0x4  linsNodeCfgIdentify.o [1]
+  .bss               zero     0x2000'16a8     0x4  linsNodeCfgIdentify.o [1]
+  .bss               zero     0x2000'16ac     0x4  measureTask.o [1]
+  .bss               zero     0x2000'16b0     0x4  measureTask.o [1]
+  .bss               zero     0x2000'16b4     0x4  measureTask.o [1]
+  .bss               zero     0x2000'16b8     0x4  measureTask.o [1]
+  .bss               zero     0x2000'16bc     0x4  pmu_device.o [1]
+  .bss               zero     0x2000'16c0     0x4  pwm_device.o [1]
+  .bss               zero     0x2000'16c4     0x4  systick_device.o [1]
+  .bss               zero     0x2000'16c8     0x4  uart_device.o [1]
+  .bss               zero     0x2000'16cc     0x4  wdt_device.o [1]
+  .bss               zero     0x2000'16d0     0x4  colorFormula.o [3]
+  .bss               zero     0x2000'16d4     0x2  adc_device.o [1]
+  .bss               zero     0x2000'16d6     0x2  taskManager.o [1]
+  .bss               zero     0x2000'16d8     0x1  applicationTask.o [1]
+  .bss               zero     0x2000'16d9     0x1  applicationTask.o [1]
+  .bss               zero     0x2000'16da     0x1  colorCompensationTask.o [1]
+  .bss               zero     0x2000'16db     0x1  linslaveTask.o [1]
+  .bss               zero     0x2000'16dc     0x1  linslaveTask.o [1]
+  .bss               zero     0x2000'16dd     0x1  linsNodeCfgIdentify.o [1]
+  .bss               zero     0x2000'16de     0x1  measureTask.o [1]
+  .bss               zero     0x2000'16df     0x1  measureTask.o [1]
+  .bss               zero     0x2000'16e0     0x1  measureTask.o [1]
+  .bss               zero     0x2000'16e1     0x1  measureTask.o [1]
+  .bss               zero     0x2000'16e2     0x1  measureTask.o [1]
+  .bss               zero     0x2000'16e3     0x1  pdsTask.o [1]
+  .bss               zero     0x2000'16e4     0x1  pdsTask.o [1]
+  .bss               zero     0x2000'16e5     0x1  safetyMonitorTask.o [1]
+  .bss               zero     0x2000'16e6     0x1  safetyMonitorTask.o [1]
+  .bss               zero     0x2000'16e7     0x1  safetyMonitorTask.o [1]
+  .bss               zero     0x2000'16e8     0x1  safetyMonitorTask.o [1]
+  .bss               zero     0x2000'16e9     0x1  safetyMonitorTask.o [1]
+  .bss               zero     0x2000'16ea     0x1  ColorMixingTask.o [3]
+  .bss               zero     0x2000'16eb     0x1  ColorMixingTask.o [3]
+                            - 0x2000'16ec  0x152c
+
+"P2", part 3 of 3:                          0x800
+  CSTACK                      0x2000'16f0   0x800  <Block>
+    CSTACK           uninit   0x2000'16f0   0x800  <Block tail>
+                            - 0x2000'1ef0   0x800
+
+Unused ranges:
+
+         From           To    Size
+         ----           --    ----
+       0x8757       0xffff  0x78a9
+  0x2000'01bd  0x2000'01bf     0x3
+  0x2000'16ec  0x2000'16ef     0x4
+  0x2000'1ef0  0x2000'3fff  0x2110
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x152c:
+          0x2000'01c0  0x152c
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0xb5 (40% of destination):
+               0x86a2    0xb5
+    1 destination range, total size 0x1bd:
+          0x2000'0000   0x1bd
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                            ro code  ro data  rw data
+    ------                            -------  -------  -------
+command line/config:
+    -----------------------------------------------------------
+    Total:
+
+D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj: [1]
+    LedParamTables_OSRAM_LRTB_GVSG.o       32    1 464
+    adc_device.o                        1 628                14
+    applicationTask.o                   2 252        9       50
+    buck_device.o                         168                 4
+    clock_device.o                        168        2        4
+    colorCompensationTask.o               648       11       26
+    crc32.o                               112             1 024
+    cstartup_M.o                           16      192
+    flash_device.o                        184
+    gpio_device.o                         320                36
+    hwProtection.o                        396                 8
+    hwcfg.o                               920
+    lin_device.o                          758       20       28
+    linsNodeCfgIdentify.o               1 356                 9
+    linslaveTask.o                      1 040       48      358
+    low_level_init.o                      136
+    main.o                                 16
+    measureTask.o                       3 136       11    1 519
+    pdsTask.o                             756               502
+    pmu_device.o                          252                 4
+    pwmAux_device.o                        76                 8
+    pwm_device.o                          624                52
+    safetyMonitorTask.o                   588       10       37
+    spi_device.o                            2
+    systemInit.o                          272
+    systick_device.o                      108                 4
+    taskManager.o                         164       15       40
+    timer_device.o                        140       14       32
+    uart_device.o                         152                36
+    wdt_device.o                           92                 4
+    -----------------------------------------------------------
+    Total:                             16 512    1 796    3 799
+
+BuckOperation.a: [2]
+    buckOperation.o                       560
+    -----------------------------------------------------------
+    Total:                                560
+
+ColorMixingTask_RugbyHP_CS01.a: [3]
+    ColorMixingTask.o                   4 796        1    1 574
+    colorFormula.o                      6 932        8      300
+    -----------------------------------------------------------
+    Total:                             11 728        9    1 874
+
+LinStackTask_RugbyHP_CS01.a: [4]
+    LinStackTask.o                      2 812       68      181
+    -----------------------------------------------------------
+    Total:                              2 812       68      181
+
+SoftTimerTask_RugbyHP_CS01.a: [5]
+    softTimerTask.o                       252                 8
+    -----------------------------------------------------------
+    Total:                                252                 8
+
+dl6M_tln.a: [6]
+    exit.o                                  8
+    -----------------------------------------------------------
+    Total:                                  8
+
+rt6M_tl.a: [7]
+    ABImemcpy.o                            92
+    I32DivModFast.o                       224
+    I64DivMod.o                           168
+    I64Mul.o                               50
+    U64Shr.o                               30
+    XXexit.o                               12
+    cexit.o                                10
+    cmain.o                                30
+    data_init.o                            40
+    lz77_init_single.o                    126
+    uwrite4.o                              20
+    zero_init3.o                           60
+    -----------------------------------------------------------
+    Total:                                862
+
+    Gaps                                    8                 3
+    Linker created                                  32    2 048
+---------------------------------------------------------------
+    Grand Total:                       32 742    1 905    7 913
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base        0x85fc          --   Gb  - Linker created -
+.iar.init_table$$Limit       0x861c          --   Gb  - Linker created -
+?main                        0x861d         Code  Gb  cmain.o [7]
+ADC_GeneralInit              0x6c95  0x110  Code  Gb  adc_device.o [1]
+ADC_Handler                  0x6c15   0x80  Code  Gb  adc_device.o [1]
+ADC_Init                     0x6e05  0x3b6  Code  Gb  adc_device.o [1]
+ADC_RegisterIRQ              0x71d1   0x22  Code  Gb  adc_device.o [1]
+ADC_Start                    0x71f9   0x1c  Code  Gb  adc_device.o [1]
+APPL_GetLEDState             0x4a7d    0x6  Code  Gb  applicationTask.o [1]
+APPL_HandleColorControlCommands
+                             0x4c25  0x1fc  Code  Gb  applicationTask.o [1]
+APPL_HandleLedParamConfigRequest
+                             0x4e35  0x160  Code  Gb  applicationTask.o [1]
+APPL_PrepareLedParamRequest
+                             0x4f95  0x3b4  Code  Gb  applicationTask.o [1]
+APPL_TaskHandler             0x4bd3   0x2e  Code  Gb  applicationTask.o [1]
+ApplTimer1              0x2000'0000   0x18  Data  Lc  applicationTask.o [1]
+ApplTimerExpired1            0x4b8b   0x48  Code  Gb  applicationTask.o [1]
+BOR_Handler                  0x8239   0x10  Code  Gb  pmu_device.o [1]
+BTE_Handler                  0x8325    0x8  Code  Gb  pmu_device.o [1]
+BUCKOPT_Init                 0x7975  0x1e6  Code  Gb  buckOperation.o [2]
+BUCKOPT_SetBuckFreq          0x7941   0x34  Code  Gb  buckOperation.o [2]
+BUCK_Handler                 0x7903   0x1e  Code  Gb  buck_device.o [1]
+BUCK_Init                    0x7899   0x6a  Code  Gb  buck_device.o [1]
+CCP_TaskHandler              0x7245   0x24  Code  Gb  colorCompensationTask.o [1]
+CFL_CalculatingWhitePoint
+                              0x555  0x14c  Code  Gb  colorFormula.o [3]
+CFL_GetLedPNVolts             0x4ed   0x64  Code  Gb  colorFormula.o [3]
+CFL_GetLedPhyParams           0x385   0xb2  Code  Gb  colorFormula.o [3]
+CFL_GetMinimumIntensity
+                              0x44f   0x1e  Code  Gb  colorFormula.o [3]
+CFL_GetRunTimePhyMaxIntensity
+                              0xc41   0x10  Code  Gb  colorFormula.o [3]
+CFL_GetWhitePointParams
+                              0x47d    0x6  Code  Gb  colorFormula.o [3]
+CFL_HSLToDutyCycle           0x1aa5   0xec  Code  Gb  colorFormula.o [3]
+CFL_LuvToDutyCycle           0x1371   0xa8  Code  Gb  colorFormula.o [3]
+CFL_RGBLToDutyCycle          0x1421  0x2d2  Code  Gb  colorFormula.o [3]
+CFL_RGBToDutyCycle           0x1b91   0x40  Code  Gb  colorFormula.o [3]
+CFL_RestoreColorParams        0x6a1   0x12  Code  Gb  colorFormula.o [3]
+CFL_SetLedPNVolts             0x483   0x6a  Code  Gb  colorFormula.o [3]
+CFL_SetLedPhyParams           0x279  0x10c  Code  Gb  colorFormula.o [3]
+CFL_SetMinimumIntensity
+                              0x437   0x18  Code  Gb  colorFormula.o [3]
+CFL_SetWhitePointParams
+                              0x46d   0x10  Code  Gb  colorFormula.o [3]
+CFL_XYYToDutyCycle            0xced  0x684  Code  Gb  colorFormula.o [3]
+CFL_sRGBLToDutyCycle         0x16fd  0x178  Code  Gb  colorFormula.o [3]
+CLM_FadingIsFinished         0x483b   0x1c  Code  Gb  ColorMixingTask.o [3]
+CLM_GetColorLibraryVersion
+                             0x3665    0x6  Code  Gb  ColorMixingTask.o [3]
+CLM_GetCurrentColorParams
+                             0x4857   0x1a  Code  Gb  ColorMixingTask.o [3]
+CLM_GetLedPNVolts            0x4901   0x18  Code  Gb  ColorMixingTask.o [3]
+CLM_GetLedPhyParams          0x4895   0x14  Code  Gb  ColorMixingTask.o [3]
+CLM_GetMinimumIntensity
+                             0x48b5    0xc  Code  Gb  ColorMixingTask.o [3]
+CLM_GetWhitePointParams
+                             0x48cd   0x18  Code  Gb  ColorMixingTask.o [3]
+CLM_Init                     0x3a6d   0x3a  Code  Gb  ColorMixingTask.o [3]
+CLM_SetAbsLUV                0x42c1   0x1c  Code  Gb  ColorMixingTask.o [3]
+CLM_SetAccurateLUV           0x3cd5   0xfe  Code  Gb  ColorMixingTask.o [3]
+CLM_SetAccurateRGBL          0x3dd9  0x106  Code  Gb  ColorMixingTask.o [3]
+CLM_SetAccurateSRGBL         0x3ef1  0x10a  Code  Gb  ColorMixingTask.o [3]
+CLM_SetAccurateXYY           0x3bc7   0xfe  Code  Gb  ColorMixingTask.o [3]
+CLM_SetHSL                   0x457d  0x100  Code  Gb  ColorMixingTask.o [3]
+CLM_SetLUV                   0x42a5   0x1c  Code  Gb  ColorMixingTask.o [3]
+CLM_SetLedPNVolts            0x48e5   0x1c  Code  Gb  ColorMixingTask.o [3]
+CLM_SetLedPhyParams          0x4881   0x14  Code  Gb  ColorMixingTask.o [3]
+CLM_SetLimitedMaxIntensity
+                             0x3bb7   0x10  Code  Gb  ColorMixingTask.o [3]
+CLM_SetMinimumIntensity
+                             0x48a9    0xc  Code  Gb  ColorMixingTask.o [3]
+CLM_SetPWMs                  0x4783   0xb8  Code  Gb  ColorMixingTask.o [3]
+CLM_SetRGB                   0x4681  0x102  Code  Gb  ColorMixingTask.o [3]
+CLM_SetRGBL                  0x42dd  0x10c  Code  Gb  ColorMixingTask.o [3]
+CLM_SetSRGBAbsL              0x455d   0x20  Code  Gb  ColorMixingTask.o [3]
+CLM_SetSRGBL                 0x453d   0x20  Code  Gb  ColorMixingTask.o [3]
+CLM_SetWhitePointParams
+                             0x48c1    0xc  Code  Gb  ColorMixingTask.o [3]
+CLM_SetXYAbsY                0x4159   0x1c  Code  Gb  ColorMixingTask.o [3]
+CLM_SetXYY                   0x413d   0x1c  Code  Gb  ColorMixingTask.o [3]
+CLM_TaskHandler              0x3abf   0x42  Code  Gb  ColorMixingTask.o [3]
+CLM_TaskHandler::cmState
+                        0x2000'16eb    0x1  Data  Lc  ColorMixingTask.o [3]
+CRC32_GetRunTimeCRC32        0x21cf   0x36  Code  Gb  crc32.o [1]
+CRC32_Init                   0x219d   0x32  Code  Gb  crc32.o [1]
+CRC32_Table             0x2000'0c18  0x400  Data  Lc  crc32.o [1]
+CSTACK$$Base            0x2000'16f0          --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'1ef0          --   Gb  - Linker created -
+Clock_GetSystemClock         0x56bb    0x6  Code  Gb  clock_device.o [1]
+Clock_SystemMainClockInit
+                             0x5641   0x7a  Code  Gb  clock_device.o [1]
+DiagnosticSubscribedCmdsHandle
+                             0x2217  0x23c  Code  Gb  linslaveTask.o [1]
+DnnBroadcastNad         0x2000'0188    0x2  Data  Lc  LinStackTask.o [4]
+Flash_EraseSector            0x49bd    0xc  Code  Gb  flash_device.o [1]
+Flash_WriteWord              0x49c9   0x10  Code  Gb  flash_device.o [1]
+GPIO_Handler                 0x5ac5   0x54  Code  Gb  gpio_device.o [1]
+GPIO_Init                    0x5b19   0x72  Code  Gb  gpio_device.o [1]
+GPIO_Read                    0x5bbf   0x30  Code  Gb  gpio_device.o [1]
+GPIO_Set                     0x5b8b   0x34  Code  Gb  gpio_device.o [1]
+HWCFG_Get1V2TrimCode         0x6a95   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetADCCodeLEDPN_1V5
+                             0x69c1   0x3a  Code  Gb  hwcfg.o [1]
+HWCFG_GetADCCodeLEDPN_4V0
+                             0x6981   0x3c  Code  Gb  hwcfg.o [1]
+HWCFG_GetADCCode_PTATLED
+                             0x68b9   0x26  Code  Gb  hwcfg.o [1]
+HWCFG_GetADCCode_VBAT13V5
+                             0x6927   0x26  Code  Gb  hwcfg.o [1]
+HWCFG_GetADCCode_VBAT8V0
+                             0x694d   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetFlashMapVersion
+                             0x6845    0x8  Code  Gb  hwcfg.o [1]
+HWCFG_GetLDO1V5OCPTrimCode
+                             0x6b09   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetLDO1V5TrimCode
+                             0x6ab9   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetLDO3V3OCPTrimCode
+                             0x6b31   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetLDO3V3TrimCode
+                             0x6ae1   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetLDO5V0OCPTrimCode
+                             0x6b59   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetLEDBiasTrimValue
+                             0x6a01   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetLEDTrimValue        0x6a25   0x42  Code  Gb  hwcfg.o [1]
+HWCFG_GetLINM_TxBiasBoost
+                             0x6903   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetLINS_TxBiasBoost
+                             0x68df   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetOffLEDTrimValue
+                             0x6a6d   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetRCHFClockCalibValue
+                             0x684d   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetRCLFClockCalibValue
+                             0x6871   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_GetVBG                 0x6895   0x24  Code  Gb  hwcfg.o [1]
+HWCFG_TrimAccessUnlock       0x6b81   0x1c  Code  Gb  hwcfg.o [1]
+HW_PROT_GetBattVoltState
+                             0x783f   0x10  Code  Gb  hwProtection.o [1]
+HW_PROT_RegisterOverVoltageIRQ
+                             0x77c9   0x22  Code  Gb  hwProtection.o [1]
+HW_PROT_RegisterUnderVoltageIRQ
+                             0x781d   0x22  Code  Gb  hwProtection.o [1]
+HW_PROT_SetOverVoltage       0x7797   0x32  Code  Gb  hwProtection.o [1]
+HW_PROT_SetUnderVoltage
+                             0x77eb   0x32  Code  Gb  hwProtection.o [1]
+HardFault_Handler            0x830d    0x8  Code  Gb  pmu_device.o [1]
+IOCTRLA_Handler              0x563d    0x2  Code  Gb  lin_device.o [1]
+Key_Read                     0x4a97   0xf4  Code  Lc  applicationTask.o [1]
+Key_Read::keyDelay      0x2000'1684    0x4  Data  Lc  applicationTask.o [1]
+Key_Read::keyFlag       0x2000'1688    0x4  Data  Lc  applicationTask.o [1]
+Key_Read::keyOldValue   0x2000'1680    0x4  Data  Lc  applicationTask.o [1]
+Key_Read::keyState      0x2000'1678    0x4  Data  Lc  applicationTask.o [1]
+Key_Read::keyTemp       0x2000'167c    0x4  Data  Lc  applicationTask.o [1]
+Key_Read::keyValue      0x2000'1674    0x4  Data  Lc  applicationTask.o [1]
+Key_Scan                     0x4a83   0x14  Code  Lc  applicationTask.o [1]
+LED_State               0x2000'16d9    0x1  Data  Lc  applicationTask.o [1]
+LINM_Handler                 0x5551   0x4a  Code  Gb  lin_device.o [1]
+LINM_ReadBuffer              0x54dd   0x36  Code  Gb  lin_device.o [1]
+LINS_AutoAddressingSwitch
+                             0x54b5   0x18  Code  Gb  lin_device.o [1]
+LINS_GetPIDFromFID           0x2549   0x58  Code  Gb  linslaveTask.o [1]
+LINS_GetUcndFramesTable
+                             0x220d    0xa  Code  Gb  linslaveTask.o [1]
+LINS_Handler                 0x54cd   0x10  Code  Gb  lin_device.o [1]
+LINS_Init                    0x5399  0x106  Code  Gb  lin_device.o [1]
+LINS_RegisterLINStack_IRQ
+                             0x549f   0x16  Code  Gb  lin_device.o [1]
+LINS_TaskHandler             0x25b7   0x54  Code  Gb  linslaveTask.o [1]
+LNCI_HandleNodeCfgIdentifyRequest
+                             0x3181  0x4d4  Code  Gb  linsNodeCfgIdentify.o [1]
+LNCI_Init                    0x3119   0x5e  Code  Gb  linsNodeCfgIdentify.o [1]
+LP_GetTempTableBlue          0x1cb1    0x6  Code  Gb  LedParamTables_OSRAM_LRTB_GVSG.o [1]
+LP_GetTempTableGreen         0x1cab    0x6  Code  Gb  LedParamTables_OSRAM_LRTB_GVSG.o [1]
+LP_GetTempTableRed           0x1ca5    0x6  Code  Gb  LedParamTables_OSRAM_LRTB_GVSG.o [1]
+LedParam                0x2000'166c    0x4  Data  Lc  colorFormula.o [3]
+LedRunTimeParam         0x2000'138c  0x120  Data  Lc  colorFormula.o [3]
+LinStack_TaskHandler         0x2901   0xba  Code  Gb  LinStackTask.o [4]
+Lullaby_Handler              0x828f   0x2e  Code  Gb  pmu_device.o [1]
+MES_GetBatteryVolt           0x6585   0x1e  Code  Gb  measureTask.o [1]
+MES_GetBuckVolt              0x65ad   0x20  Code  Gb  measureTask.o [1]
+MES_GetChipTemperature       0x65d1   0x26  Code  Gb  measureTask.o [1]
+MES_GetLedRGBTemperature
+                             0x6661   0x3e  Code  Gb  measureTask.o [1]
+MES_GetLedTemperature        0x6611   0x44  Code  Gb  measureTask.o [1]
+MES_GetRunTimeLedPNVolt
+                             0x66a5   0x3a  Code  Gb  measureTask.o [1]
+MES_MnftGetLedInfo           0x66e9  0x140  Code  Gb  measureTask.o [1]
+MES_TaskHandler              0x6279   0x4e  Code  Gb  measureTask.o [1]
+NMI_Handler                  0x8305    0x8  Code  Gb  pmu_device.o [1]
+N_As_Count              0x2000'0174    0x4  Data  Lc  LinStackTask.o [4]
+N_Cr_Count              0x2000'0178    0x4  Data  Lc  LinStackTask.o [4]
+OVTEMP_Handler               0x7745    0x2  Code  Gb  hwProtection.o [1]
+OverVoltageProtection_ISR
+                             0x7689    0xa  Code  Lc  safetyMonitorTask.o [1]
+PDS_GetLINParam              0x2011    0x4  Code  Gb  pdsTask.o [1]
+PDS_GetLedParam              0x200d    0x4  Code  Gb  pdsTask.o [1]
+PDS_Init                     0x1da5  0x1e4  Code  Gb  pdsTask.o [1]
+PDS_TaskHandler              0x2015   0x3c  Code  Gb  pdsTask.o [1]
+PHY_CHANNEL_B                0x6c0d    0x8  Code  Lc  adc_device.o [1]
+PHY_CHANNEL_B                0x5c1d    0x8  Code  Lc  measureTask.o [1]
+PHY_CHANNEL_B                0x5811    0x8  Code  Lc  pwm_device.o [1]
+PHY_CHANNEL_G                0x6c01    0xc  Code  Lc  adc_device.o [1]
+PHY_CHANNEL_G                0x5c11    0xc  Code  Lc  measureTask.o [1]
+PHY_CHANNEL_G                0x5805    0xc  Code  Lc  pwm_device.o [1]
+PHY_CHANNEL_R                0x6bf5    0xc  Code  Lc  adc_device.o [1]
+PHY_CHANNEL_R                0x5c05    0xc  Code  Lc  measureTask.o [1]
+PHY_CHANNEL_R                0x57f9    0xc  Code  Lc  pwm_device.o [1]
+PMU_BORInit                  0x8249   0x46  Code  Gb  pmu_device.o [1]
+PWMAUX_Handler               0x854d   0x3e  Code  Gb  pwmAux_device.o [1]
+PWM_Handler                  0x5819   0x10  Code  Gb  pwm_device.o [1]
+PWM_Init                     0x5829   0x42  Code  Gb  pwm_device.o [1]
+PWM_LedIsOn                  0x597f   0x4c  Code  Gb  pwm_device.o [1]
+PWM_SetLedChannelCurrent
+                             0x59e9   0x54  Code  Gb  pwm_device.o [1]
+PWM_SetMatchValue            0x586b   0x1e  Code  Gb  pwm_device.o [1]
+PWM_SetRGBValue              0x58a3   0xc4  Code  Gb  pwm_device.o [1]
+PWM_StartAndUpdate           0x5889   0x1a  Code  Gb  pwm_device.o [1]
+PWM_UpdateFinished           0x5967   0x18  Code  Gb  pwm_device.o [1]
+PendSV_Handler               0x831d    0x8  Code  Gb  pmu_device.o [1]
+Region$$Table$$Base          0x85fc          --   Gb  - Linker created -
+Region$$Table$$Limit         0x861c          --   Gb  - Linker created -
+SAEJ2602CfgReqCallback  0x2000'0168    0x4  Data  Lc  LinStackTask.o [4]
+SAEJ2602DNNBroadcastReqCallback
+                        0x2000'016c    0x4  Data  Lc  LinStackTask.o [4]
+SAFM_TaskHandler             0x74e5   0x28  Code  Gb  safetyMonitorTask.o [1]
+SDIO_Handler                 0x832d    0x8  Code  Gb  pmu_device.o [1]
+SPI_Handler                  0x86a1    0x2  Code  Gb  spi_device.o [1]
+SVC_Handler                  0x8315    0x8  Code  Gb  pmu_device.o [1]
+SYS_Init                     0x81c1   0x60  Code  Gb  systemInit.o [1]
+SoftTimer_ExpireCallback
+                             0x57e1   0x12  Code  Gb  softTimerTask.o [5]
+SoftTimer_Start              0x56fd   0x14  Code  Gb  softTimerTask.o [5]
+SoftTimer_Started            0x5745   0x18  Code  Gb  softTimerTask.o [5]
+SoftTimer_Stop               0x5711   0x34  Code  Gb  softTimerTask.o [5]
+SoftTimer_TaskHandler        0x575d   0x42  Code  Gb  softTimerTask.o [5]
+SysTick_Handler              0x834d   0x10  Code  Gb  systick_device.o [1]
+SysTick_Init                 0x835d   0x30  Code  Gb  systick_device.o [1]
+TEMP_CURVE_TABLE_BLUE        0x7f40  0x1e8  Data  Lc  LedParamTables_OSRAM_LRTB_GVSG.o [1]
+TEMP_CURVE_TABLE_GREEN       0x7d58  0x1e8  Data  Lc  LedParamTables_OSRAM_LRTB_GVSG.o [1]
+TEMP_CURVE_TABLE_RED         0x7b70  0x1e8  Data  Lc  LedParamTables_OSRAM_LRTB_GVSG.o [1]
+TM_PostTask                  0x4a3b   0x12  Code  Gb  taskManager.o [1]
+TM_RunTasks                  0x49d9   0x62  Code  Gb  taskManager.o [1]
+TM_TaskIsPending             0x4a4d   0x22  Code  Gb  taskManager.o [1]
+Timer0_Handler               0x8459   0x2a  Code  Gb  timer_device.o [1]
+Timer1_Handler               0x8483   0x2a  Code  Gb  timer_device.o [1]
+Timer2_Handler               0x261d   0x10  Code  Gb  LinStackTask.o [4]
+UART_Handler                 0x83a1   0x72  Code  Gb  uart_device.o [1]
+UnconditionalCmdsTable  0x2000'0058   0x40  Data  Lc  linslaveTask.o [1]
+UnconditionalPublishedCmdsISR
+                             0x2481   0xc2  Code  Gb  linslaveTask.o [1]
+UnconditionalPublishedCmdsTxFinishedISR
+                             0x2453   0x20  Code  Gb  linslaveTask.o [1]
+UnconditionalSubscribedCmdsHandle
+                             0x25a1   0x16  Code  Gb  linslaveTask.o [1]
+UnderVoltageProtection_ISR
+                             0x767f    0xa  Code  Lc  safetyMonitorTask.o [1]
+VBAT_Handler                 0x7747   0x50  Code  Gb  hwProtection.o [1]
+WDTA_Clear                   0x5aa3    0x8  Code  Gb  wdt_device.o [1]
+WDTA_Enable                  0x5a7b   0x28  Code  Gb  wdt_device.o [1]
+WDTA_Start                   0x82bd   0x1c  Code  Lc  pmu_device.o [1]
+WICA_Handler                 0x55a9   0x6c  Code  Gb  lin_device.o [1]
+WatchdogA_Handler            0x5a79    0x2  Code  Gb  wdt_device.o [1]
+Watchdog_Handler             0x5a69   0x10  Code  Gb  wdt_device.o [1]
+__NVIC_DisableIRQ            0x7725   0x20  Code  Lc  hwProtection.o [1]
+__NVIC_DisableIRQ            0x8439   0x20  Code  Lc  timer_device.o [1]
+__NVIC_EnableIRQ             0x6bdd   0x18  Code  Lc  adc_device.o [1]
+__NVIC_EnableIRQ             0x770d   0x18  Code  Lc  hwProtection.o [1]
+__NVIC_EnableIRQ             0x5349   0x18  Code  Lc  lin_device.o [1]
+__NVIC_EnableIRQ             0x74c1   0x18  Code  Lc  safetyMonitorTask.o [1]
+__NVIC_EnableIRQ             0x8335   0x18  Code  Lc  systick_device.o [1]
+__aeabi_idiv                 0x1cf1         Code  Gb  I32DivModFast.o [7]
+__aeabi_idivmod              0x1cf1         Code  Gb  I32DivModFast.o [7]
+__aeabi_ldivmod              0x20f5         Code  Gb  I64DivMod.o [7]
+__aeabi_llsr                 0x1bd5         Code  Gb  U64Shr.o [7]
+__aeabi_lmul                 0x1c71         Code  Gb  I64Mul.o [7]
+__aeabi_memcpy               0x2099         Code  Gb  ABImemcpy.o [7]
+__aeabi_memcpy4              0x20c1         Code  Wk  ABImemcpy.o [7]
+__aeabi_uidiv                0x1cf7         Code  Gb  I32DivModFast.o [7]
+__aeabi_uidivmod             0x1cf7         Code  Gb  I32DivModFast.o [7]
+__aeabi_uldivmod             0x2133         Code  Gb  I64DivMod.o [7]
+__aeabi_uwrite4              0x56e9         Code  Gb  uwrite4.o [7]
+__cmain                      0x861d         Code  Gb  cmain.o [7]
+__exit                       0x8661         Code  Gb  XXexit.o [7]
+__iar_data_init3             0x85d5   0x28  Code  Gb  data_init.o [7]
+__iar_lz77_init_single3
+                             0x1bf3   0x7e  Code  Gb  lz77_init_single.o [7]
+__iar_program_start          0x8681   0x10  Code  Gb  cstartup_M.o [1]
+__iar_zero_init3             0x8599   0x3c  Code  Gb  zero_init3.o [7]
+__low_level_init             0x84c5   0x88  Code  Gb  low_level_init.o [1]
+__vector_table                  0x0   0xc0  Data  Lc  cstartup_M.o [1]
+_call_main                   0x8629         Code  Gb  cmain.o [7]
+_exit                        0x8655         Code  Gb  cexit.o [7]
+_main                        0x8637         Code  Gb  cmain.o [7]
+adcCallback             0x2000'1670    0x4  Data  Lc  adc_device.o [1]
+adcConvertDone          0x2000'16b8    0x4  Data  Lc  measureTask.o [1]
+adcMeasParamm           0x2000'16d4    0x2  Data  Lc  adc_device.o [1]
+adcResult               0x2000'1640    0x8  Data  Lc  adc_device.o [1]
+adcResult               0x2000'01c0  0x5b8  Data  Lc  measureTask.o [1]
+adcTaskState            0x2000'16df    0x1  Data  Lc  measureTask.o [1]
+addTimer                     0x579f   0x42  Code  Lc  softTimerTask.o [5]
+add_data_to_buff             0x5c25   0x44  Code  Gb  measureTask.o [1]
+applState               0x2000'16d8    0x1  Data  Lc  applicationTask.o [1]
+battLastState           0x2000'16e7    0x1  Data  Lc  safetyMonitorTask.o [1]
+battState               0x2000'16e6    0x1  Data  Lc  safetyMonitorTask.o [1]
+bor_callback            0x2000'16bc    0x4  Data  Lc  pmu_device.o [1]
+buckIsrCallback         0x2000'168c    0x4  Data  Lc  buck_device.o [1]
+busWakeUpRequestCallback
+                        0x2000'0158    0x4  Data  Lc  LinStackTask.o [4]
+ccpState                0x2000'16da    0x1  Data  Lc  colorCompensationTask.o [1]
+chipTemperatureLastState
+                        0x2000'16e9    0x1  Data  Lc  safetyMonitorTask.o [1]
+chipTemperatureState    0x2000'16e8    0x1  Data  Lc  safetyMonitorTask.o [1]
+clm_setSrgbl                 0x43f9  0x132  Code  Gb  ColorMixingTask.o [3]
+clm_setluv                   0x4175  0x126  Code  Gb  ColorMixingTask.o [3]
+clm_setxyy                   0x4005  0x126  Code  Gb  ColorMixingTask.o [3]
+colorCompTimer          0x2000'001c   0x18  Data  Lc  colorCompensationTask.o [1]
+colorCompTimerExpired        0x7239    0xc  Code  Gb  colorCompensationTask.o [1]
+colorStart                   0x3b01   0xb6  Code  Gb  ColorMixingTask.o [3]
+colorTransitionTimer    0x2000'120c  0x180  Data  Lc  ColorMixingTask.o [3]
+colorTransitionTimerExpired
+                             0x3671  0x3f6  Code  Gb  ColorMixingTask.o [3]
+currPWM                 0x2000'15ac   0x30  Data  Lc  pwm_device.o [1]
+currentFrame            0x2000'010c   0x10  Data  Lc  LinStackTask.o [4]
+dataIntegrityError      0x2000'16de    0x1  Data  Lc  measureTask.o [1]
+dataReceivedACK              0x29bb   0x24  Code  Lc  LinStackTask.o [4]
+dataResponseACK              0x29df   0x3a  Code  Lc  LinStackTask.o [4]
+diagDataRecvBuff        0x2000'152c   0x80  Data  Lc  linslaveTask.o [1]
+diagDataRspBuff         0x2000'14ac   0x80  Data  Lc  linslaveTask.o [1]
+diagFunctionalNADCallback
+                        0x2000'0164    0x4  Data  Lc  LinStackTask.o [4]
+diagPDUSubscriberBuffMaxLength
+                        0x2000'0142    0x2  Data  Lc  LinStackTask.o [4]
+diagReqLogCallback      0x2000'015c    0x4  Data  Lc  LinStackTask.o [4]
+diagReqParam            0x2000'0124   0x14  Data  Lc  LinStackTask.o [4]
+diagRspParam            0x2000'017c    0xc  Data  Lc  LinStackTask.o [4]
+diagnosticSleepRequestCallback
+                        0x2000'0154    0x4  Data  Lc  LinStackTask.o [4]
+diagnosticSubscribedCallback
+                        0x2000'0150    0x4  Data  Lc  LinStackTask.o [4]
+diagnostics_table       0x2000'0194   0x20  Data  Lc  LinStackTask.o [4]
+disAutoSleep            0x2000'018f    0x1  Data  Lc  LinStackTask.o [4]
+disBitMonitor           0x2000'018e    0x1  Data  Lc  LinStackTask.o [4]
+doColorCompensationHandle
+                             0x7269  0x24c  Code  Gb  colorCompensationTask.o [1]
+eventTriggeredLedOn     0x2000'16dc    0x1  Data  Lc  linslaveTask.o [1]
+exit                         0x864b    0x8  Code  Gb  exit.o [6]
+f_FLASH_EraseSector          0x4921   0x28  Code  Lc  flash_device.o [1]
+f_FLASH_WriteWord            0x4949   0x3c  Code  Lc  flash_device.o [1]
+fadingMode              0x2000'16ea    0x1  Data  Lc  ColorMixingTask.o [3]
+frameIdLogCallback      0x2000'0160    0x4  Data  Lc  LinStackTask.o [4]
+frameTable              0x2000'16a8    0x4  Data  Lc  linsNodeCfgIdentify.o [1]
+getControlledMaxIntensity
+                              0xb01   0xb8  Code  Gb  colorFormula.o [3]
+getCurrentColorPointRatio
+                              0x6bd  0x3a0  Code  Gb  colorFormula.o [3]
+getCurrentMaxIntensity        0xbb9   0x88  Code  Gb  colorFormula.o [3]
+getCurrentXY                  0xa5d   0xa4  Code  Gb  colorFormula.o [3]
+getDataBits                    0xc1   0x40  Code  Gb  colorFormula.o [3]
+getDeltaVolt                  0xc59   0x1e  Code  Gb  colorFormula.o [3]
+getEfficient                  0xc77   0x18  Code  Gb  colorFormula.o [3]
+getMulDataWithScale           0x1dd   0x9c  Code  Gb  colorFormula.o [3]
+getScaleRateFromINT64ToINT32
+                              0x101   0x54  Code  Gb  colorFormula.o [3]
+getScaleRateFromU32ToU16
+                              0x155   0x20  Code  Gb  colorFormula.o [3]
+getScaleRateFromU64ToU16
+                              0x175   0x3a  Code  Gb  colorFormula.o [3]
+getScaledData                 0x1af   0x2e  Code  Gb  colorFormula.o [3]
+getTypicalCoordinate          0xc8f   0x5e  Code  Gb  colorFormula.o [3]
+get_chip_temp_volt           0x5e89   0x44  Code  Gb  measureTask.o [1]
+get_chip_temperature         0x5f39   0x3e  Code  Gb  measureTask.o [1]
+get_led_temperature          0x5fdd   0x7e  Code  Gb  measureTask.o [1]
+get_volt                     0x5ecd   0x5e  Code  Gb  measureTask.o [1]
+globalTimerIrqCount     0x2000'1660    0x4  Data  Lc  softTimerTask.o [5]
+gotValidLinCommand      0x2000'013d    0x1  Data  Lc  LinStackTask.o [4]
+gpioCallback            0x2000'15dc   0x24  Data  Lc  gpio_device.o [1]
+gpios_init                   0x8139   0x16  Code  Gb  systemInit.o [1]
+handleDiagRequest            0x2633  0x1f6  Code  Lc  LinStackTask.o [4]
+hwGpTimer               0x2000'00ec   0x20  Data  Lc  timer_device.o [1]
+initialNad              0x2000'018d    0x1  Data  Lc  LinStackTask.o [4]
+intensityDegradationEnable
+                        0x2000'01b6    0x1  Data  Lc  ColorMixingTask.o [3]
+isSnpdMode              0x2000'16dd    0x1  Data  Lc  linsNodeCfgIdentify.o [1]
+j2602_CfgResponse       0x2000'013a    0x1  Data  Lc  LinStackTask.o [4]
+j2602_hardwareReset     0x2000'018a    0x1  Data  Lc  LinStackTask.o [4]
+l_sys_init                   0x2faf   0x12  Code  Gb  LinStackTask.o [4]
+lastMaxIntensity        0x2000'16d0    0x4  Data  Lc  colorFormula.o [3]
+lastXY                  0x2000'1668    0x4  Data  Lc  colorFormula.o [3]
+ledCtrl                 0x2000'0778  0x3c0  Data  Lc  ColorMixingTask.o [3]
+ledNo                   0x2000'01ba    0x1  Data  Lc  colorCompensationTask.o [1]
+ledPNState              0x2000'1658    0x8  Data  Lc  safetyMonitorTask.o [1]
+leds_driver_Init             0x8129   0x10  Code  Gb  systemInit.o [1]
+linIdleTimeout          0x2000'013c    0x1  Data  Lc  LinStackTask.o [4]
+linParams               0x2000'16a4    0x4  Data  Lc  linsNodeCfgIdentify.o [1]
+linProtocol             0x2000'0138    0x1  Data  Lc  LinStackTask.o [4]
+linStackNad             0x2000'013f    0x1  Data  Lc  LinStackTask.o [4]
+linStackState           0x2000'011c    0x1  Data  Lc  LinStackTask.o [4]
+lin_Stack_ISR                0x2a41  0x4ee  Code  Lc  LinStackTask.o [4]
+lin_Stack_ISR::command  0x2000'0192    0x1  Data  Lc  LinStackTask.o [4]
+lin_Stack_ISR::index    0x2000'0191    0x1  Data  Lc  LinStackTask.o [4]
+lin_Stack_ISR::lastValidcommand
+                        0x2000'0193    0x1  Data  Lc  LinStackTask.o [4]
+lin_Stack_ISR::txCommand
+                        0x2000'0190    0x1  Data  Lc  LinStackTask.o [4]
+lin_Stack_wakeup_ISR         0x2a19    0xc  Code  Lc  LinStackTask.o [4]
+lin_error_code          0x2000'018b    0x1  Data  Lc  LinStackTask.o [4]
+lin_stack_callback      0x2000'1698    0x4  Data  Lc  lin_device.o [1]
+lin_status              0x2000'0120    0x2  Data  Lc  LinStackTask.o [4]
+lin_wakeup_callback     0x2000'169c    0x4  Data  Lc  lin_device.o [1]
+linmFrame               0x2000'1620   0x10  Data  Lc  lin_device.o [1]
+linm_callback           0x2000'16a0    0x4  Data  Lc  lin_device.o [1]
+linsFramesCallback      0x2000'0034   0x24  Data  Lc  linslaveTask.o [1]
+linsTaskState           0x2000'16db    0x1  Data  Lc  linslaveTask.o [1]
+linsValidErrors         0x2000'0139    0x1  Data  Lc  LinStackTask.o [4]
+lins_SetTiming               0x5361   0x38  Code  Gb  lin_device.o [1]
+lins_speed_map               0x866c   0x14  Data  Lc  lin_device.o [1]
+ls_clr_error_code_log        0x2ffd    0x8  Code  Gb  LinStackTask.o [4]
+ls_clr_overrun_flag          0x300d    0x8  Code  Gb  LinStackTask.o [4]
+ls_disable_lin_auto_sleep
+                             0x3051   0x10  Code  Gb  LinStackTask.o [4]
+ls_get_lin_version           0x3101   0x18  Code  Gb  LinStackTask.o [4]
+ls_handle_diagnostic_response
+                             0x2835   0xba  Code  Gb  LinStackTask.o [4]
+ls_ifc_clear_error_status
+                             0x2fcb   0x16  Code  Gb  LinStackTask.o [4]
+ls_ifc_read_status           0x2fc1    0xa  Code  Gb  LinStackTask.o [4]
+ls_read_error_code_log       0x2fe9   0x14  Code  Gb  LinStackTask.o [4]
+ls_read_nad                  0x2fa9    0x6  Code  Gb  LinStackTask.o [4]
+ls_read_nad_from_master
+                             0x262d    0x6  Code  Gb  LinStackTask.o [4]
+ls_register_services         0x2f2f   0x5e  Code  Gb  LinStackTask.o [4]
+ls_save_configuration        0x301f    0xe  Code  Gb  LinStackTask.o [4]
+ls_set_initialNad            0x2f8d    0x6  Code  Gb  LinStackTask.o [4]
+ls_set_lins_rx_glitch_filter_1st
+                             0x3065   0x2a  Code  Gb  LinStackTask.o [4]
+ls_set_lins_rx_glitch_filter_2nd
+                             0x308f   0x2a  Code  Gb  LinStackTask.o [4]
+ls_set_lins_rx_glitch_filter_3rd
+                             0x30b9   0x2a  Code  Gb  LinStackTask.o [4]
+ls_set_nad                   0x2f93   0x16  Code  Gb  LinStackTask.o [4]
+ls_set_tp_timeout            0x302d   0x24  Code  Gb  LinStackTask.o [4]
+main                         0x863b   0x10  Code  Gb  main.o [1]
+maxLimitedIntensity     0x2000'01b8    0x2  Data  Lc  ColorMixingTask.o [3]
+measGeneralAdcCode      0x2000'1648    0x8  Data  Lc  measureTask.o [1]
+measItem                0x2000'16e2    0x1  Data  Lc  measureTask.o [1]
+measLedColorNo          0x2000'16e1    0x1  Data  Lc  measureTask.o [1]
+measLedNo               0x2000'16e0    0x1  Data  Lc  measureTask.o [1]
+measStart               0x2000'16ac    0x4  Data  Lc  measureTask.o [1]
+measSyncMode            0x2000'01bb    0x1  Data  Lc  measureTask.o [1]
+measureDoneISR               0x5c93   0x2a  Code  Gb  measureTask.o [1]
+measureParamInit             0x62d9  0x29e  Code  Gb  measureTask.o [1]
+measureParamStart            0x5cbd  0x1cc  Code  Gb  measureTask.o [1]
+ovCallback              0x2000'1694    0x4  Data  Lc  hwProtection.o [1]
+pdsState                0x2000'16e3    0x1  Data  Lc  pdsTask.o [1]
+pdsStatus               0x2000'16e4    0x1  Data  Lc  pdsTask.o [1]
+pds_store                    0x1f89   0x84  Code  Gb  pdsTask.o [1]
+pmu_init                     0x814f   0x72  Code  Gb  systemInit.o [1]
+publisherTxFinishedCallback
+                        0x2000'014c    0x4  Data  Lc  LinStackTask.o [4]
+pwmAuxReloadCallback    0x2000'1650    0x8  Data  Lc  pwmAux_device.o [1]
+pwmReloadCallback       0x2000'16c0    0x4  Data  Lc  pwm_device.o [1]
+rxBuff                  0x2000'1600   0x20  Data  Lc  uart_device.o [1]
+sRGBGammaTable               0x18a4  0x200  Data  Lc  colorFormula.o [3]
+safeMonitorState        0x2000'16e5    0x1  Data  Lc  safetyMonitorTask.o [1]
+safeMonitorTimer        0x2000'00b0   0x18  Data  Lc  safetyMonitorTask.o [1]
+safeMonitorTimerExpired
+                             0x74d9    0xc  Code  Lc  safetyMonitorTask.o [1]
+safetyHandle                 0x750d  0x172  Code  Lc  safetyMonitorTask.o [1]
+safetyInit                   0x7693   0x40  Code  Lc  safetyMonitorTask.o [1]
+setPwmValue                  0x3aa7   0x18  Code  Gb  ColorMixingTask.o [3]
+sysTickCallback         0x2000'16c4    0x4  Data  Lc  systick_device.o [1]
+systemClock             0x2000'0018    0x4  Data  Lc  clock_device.o [1]
+systemParam             0x2000'1018  0x1f4  Data  Lc  pdsTask.o [1]
+targetColor             0x2000'0b38   0xe0  Data  Lc  ColorMixingTask.o [3]
+taskFlags               0x2000'16d6    0x2  Data  Lc  taskManager.o [1]
+taskHandlers            0x2000'00c8   0x24  Data  Lc  taskManager.o [1]
+tasksMask               0x2000'01b4    0x2  Data  Lc  taskManager.o [1]
+tempFrame               0x2000'1630   0x10  Data  Lc  LinStackTask.o [4]
+timers                  0x2000'1664    0x4  Data  Lc  softTimerTask.o [5]
+txStatus                0x2000'0140    0x1  Data  Lc  LinStackTask.o [4]
+uartRxDataCallback      0x2000'16c8    0x4  Data  Lc  uart_device.o [1]
+unconditionalRecvCallback
+                        0x2000'0144    0x4  Data  Lc  LinStackTask.o [4]
+unconditionalRspCallback
+                        0x2000'0148    0x4  Data  Lc  LinStackTask.o [4]
+unconditionalTable      0x2000'0170    0x4  Data  Lc  LinStackTask.o [4]
+unconditionalTableCount
+                        0x2000'013b    0x1  Data  Lc  LinStackTask.o [4]
+updateLedTemperature         0x605b  0x1c2  Code  Gb  measureTask.o [1]
+updateParamIndex        0x2000'16b0    0x4  Data  Lc  measureTask.o [1]
+updateParamStart        0x2000'16b4    0x4  Data  Lc  measureTask.o [1]
+updateParams                 0x6221   0x54  Code  Gb  measureTask.o [1]
+updateSystemInfo             0x5f7d   0x38  Code  Gb  measureTask.o [1]
+updateTimer             0x2000'0098   0x18  Data  Lc  measureTask.o [1]
+updateTimerExpired           0x5c69   0x2a  Code  Gb  measureTask.o [1]
+updateTimerExpired::measWaitCount
+                        0x2000'01bc    0x1  Data  Lc  measureTask.o [1]
+uvCallback              0x2000'1690    0x4  Data  Lc  hwProtection.o [1]
+wakeupReqCount          0x2000'018c    0x1  Data  Lc  LinStackTask.o [4]
+wakeupReqState          0x2000'013e    0x1  Data  Lc  LinStackTask.o [4]
+wdt1Callback            0x2000'16cc    0x4  Data  Lc  wdt_device.o [1]
+
+
+[1] = D:\Project\83213A\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Obj
+[2] = BuckOperation.a
+[3] = ColorMixingTask_RugbyHP_CS01.a
+[4] = LinStackTask_RugbyHP_CS01.a
+[5] = SoftTimerTask_RugbyHP_CS01.a
+[6] = dl6M_tln.a
+[7] = rt6M_tl.a
+
+  32 742 bytes of readonly  code memory
+   1 905 bytes of readonly  data memory
+   7 913 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

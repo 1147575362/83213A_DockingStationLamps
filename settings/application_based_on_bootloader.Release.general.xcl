@@ -1,0 +1,13 @@
+"C:\Program Files (x86)\IAR Systems\Embedded Workbench 8.1\arm\bin\armproc.dll" 
+
+"C:\Program Files (x86)\IAR Systems\Embedded Workbench 8.1\arm\bin\armjlink2.dll" 
+
+"E:\SDK\英迪芯微\83213A\iND83213ACS01 - app_v1.14&v1.17 & boot_v1.09_2025.08.20\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\libdev_iND83213A_CS01_App_B0.01.14_lin_2.1.0_colorlib_2.2.2\Release\Exe\rugbyHP_cs01_app_based_on_bootloader.out" 
+
+--plugin="C:\Program Files (x86)\IAR Systems\Embedded Workbench 8.1\arm\bin\armbat.dll" 
+
+--flash_loader="C:\Program Files (x86)\IAR Systems\Embedded Workbench 8.1\arm\config\flashloader\IndieMicro\FlashLoader_IND83213.board" 
+
+
+
+
